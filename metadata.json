@@ -1,0 +1,6 @@
+{
+  "name": "مختارات باردن لألغاز الشطرنج",
+  "description": "10 ألغاز شطرنج تكتيكية مختارة من كتاب 300 لغز شطرنج لليونارد باردن، بأسلوب تفاعلي مستوحى من Chess.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
